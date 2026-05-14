@@ -1,10 +1,7 @@
-name: aws-s3b
-description: A minimal AWS TypeScript Pulumi program
-runtime:
-  name: nodejs
-  options:
-    packagemanager: npm
+name: s3-bucket
+description: A minimal AWS Java Pulumi program
+runtime: java
 config:
   pulumi:tags:
     value:
-      pulumi:template: aws-typescript
+      pulumi:template: aws-java
