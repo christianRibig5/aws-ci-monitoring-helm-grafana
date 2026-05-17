@@ -51,7 +51,7 @@ public class Variables {
     // To check available stacks:
     // pulumi stack ls
     //
-    public static final String VPC_STACK_REFERENCE = "christianRibig5/vpc/dev";
+    public static final String VPC_STACK_REFERENCE = "christianRibig5/vpc/dev";// "christianRibig5/vpc/dev";
 
     // Logical environment name
     public static final String ENVIRONMENT_NAME = "dev";
@@ -69,7 +69,7 @@ public class Variables {
     public static final String CLUSTER_NAME = "eksdemo";
 
     // Leave null for AWS default supported version
-    public static final String CLUSTER_VERSION = null;
+    public static final String CLUSTER_VERSION = "1.34";
 
     // Leave null to use AWS default Kubernetes service CIDR
     public static final String CLUSTER_SERVICE_IPV4_CIDR = null;
@@ -105,6 +105,21 @@ public class Variables {
 
     // Node root volume size in GB
     public static final int NODE_DISK_SIZE = 20;
+
+    // For dynamic subnet count
+    public static final int SUBNET_COUNT = 3;
+
+    // Node desired size
+    public static final int NODE_DESIRED_SIZE = 3;
+
+    // Node minimum size
+    public static final int NODE_MIN_SIZE = 1;
+
+    // Node maximum size
+    public static final int NODE_MAX_SIZE = 6;
+
+    // Node maxUnavailablePercentage size
+    public static final int NODE_MAX_UNAVAILABLE_PERCENTAGE = 33;
 
     /*
      * =========================================================

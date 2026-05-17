@@ -1,3 +1,9 @@
-myproject/App.class
-myproject/Variables.class
+myproject/EksNodeGroupPrivate.class
+myproject/EksTags.class
 myproject/VpcStackReference.class
+myproject/App.class
+myproject/EksClusterIamRole.class
+myproject/Variables.class
+myproject/DataSourcesAndLocals.class
+myproject/EksNodeGroupIamRole.class
+myproject/EksCluster.class

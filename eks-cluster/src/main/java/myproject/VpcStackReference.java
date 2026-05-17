@@ -50,22 +50,16 @@ public class VpcStackReference {
     @SuppressWarnings("unchecked")
     public VpcStackReference() {
 
-        this.vpcStack = new StackReference(
-                "vpc-reference",
-                StackReferenceArgs.builder()
-                        .name(Variables.VPC_STACK_REFERENCE)
-                        .build());
+        this.vpcStack = new StackReference("vpc-reference", StackReferenceArgs.builder()
+                .name(Variables.VPC_STACK_REFERENCE)
+                .build());
 
-        this.vpcId = this.vpcStack
-                .requireOutput("vpc_id")
-                .applyValue(value -> (String) value);
+        this.vpcId = this.vpcStack.requireOutput("vpc_id").applyValue(value -> (String) value);
 
-        this.privateSubnetIds = this.vpcStack
-                .requireOutput("private_subnet_ids")
+        this.privateSubnetIds = this.vpcStack.requireOutput("private_subnet_ids")
                 .applyValue(value -> (List<String>) value);
 
-        this.publicSubnetIds = this.vpcStack
-                .requireOutput("public_subnet_ids")
+        this.publicSubnetIds = this.vpcStack.requireOutput("public_subnet_ids")
                 .applyValue(value -> (List<String>) value);
     }
 

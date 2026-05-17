@@ -1,3 +1,9 @@
 /Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/App.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/DataSourcesAndLocals.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/EksCluster.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/EksClusterIamRole.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/EksNodeGroupIamRole.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/EksNodeGroupPrivate.java
+/Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/EksTags.java
 /Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/Variables.java
 /Volumes/SSD-Leg/Documents/pulumi-IaC-projects/eks-cluster/src/main/java/myproject/VpcStackReference.java
